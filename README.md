@@ -1,29 +1,44 @@
 <div align="center">
-  <img src="assets/banner.gif" width="100%" alt="BR.10 — The Art of Becoming" />
-
-  ### Bishal Ranjan Ray
-  Cloud by profession. Code by curiosity. Football by obsession.
-
-  `Azure` · `Software Engineering` · `DevOps`
+  <img src="assets/banner.gif" width="100%" />
 </div>
 
----
+### 主人公 — the protagonist.
 
-### 第01話 — The craft
+# just a guy on the internet.
 
-Building at the intersection of cloud, code and creativity.
-Currently working at Fidelity International and exploring software engineering, distributed systems and creative development.
+Cloud by profession. Code by curiosity. Football by obsession.
 
-### 第02話 — The experiments
-
-- **BR.10** — A personal corner of the internet.
-- **Football Video Studio** — An experiment in automated football storytelling.
-
-### 第03話 — The ego test
-
-Can you see the passing lane before everyone else?
-
-[**PLAY THE EGO TEST ↗**](https://YOUR_USERNAME.github.io/YOUR_USERNAME/)
+Somewhere between building scalable systems and turning
+random midnight ideas into repositories.
 
 ---
-<div align="center"><sub>克己 — Self-mastery. The next chapter is unwritten.</sub></div>
+
+### 現在 — the current arc.
+
+Engineering @ **Fidelity International**
+
+- exploring software engineering, cloud & distributed systems.
+- building things because curiosity said so.
+- collecting knowledge, not just certificates.
+- figuring things out, one commit at a time.
+
+---
+
+### 日常 — outside the main plot.
+
+Football. Anime. Cooking. Creative experiments.
+
+Probably overthinking football tactics or starting another
+side project before finishing the previous one.
+
+---
+
+<div align="center">
+
+### 未完成。
+
+*unfinished, by design.*
+
+`to be continued...`
+
+</div>
