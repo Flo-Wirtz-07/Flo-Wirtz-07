@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="PROJECT 10 — The Art of Becoming" />
+  <img src="assets/banner.gif" width="100%" alt="BR.10 — The Art of Becoming" />
 
   ### Bishal Ranjan Ray
   Cloud by profession. Code by curiosity. Football by obsession.
@@ -23,7 +23,7 @@ Currently working at Fidelity International and exploring software engineering, 
 
 Can you see the passing lane before everyone else?
 
-[**PLAY THE EGO TEST ↗**](https://Flo-Wirtz-07.github.io/Flo-Wirtz-07/)
+[**PLAY THE EGO TEST ↗**](https://YOUR_USERNAME.github.io/YOUR_USERNAME/)
 
 ---
 <div align="center"><sub>克己 — Self-mastery. The next chapter is unwritten.</sub></div>
