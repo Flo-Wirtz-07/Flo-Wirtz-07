@@ -8,16 +8,15 @@
 
 </div>
 
-### 主人公 — the protagonist.
+### <img src="assets/protagonist.svg" alt="主人公 — the protagonist." />
 
 # just a guy on the internet.
 
-Somewhere between building scalable systems and turning
-random midnight ideas into repositories.
+Somewhere between building scalable systems and turning random midnight ideas into repositories.
 
 ---
 
-### 現在 — the current arc.
+### <img src="assets/current-arc.svg" alt="現在 — the current arc." />
 
 Engineering @ **Fidelity International**
 
@@ -36,18 +35,17 @@ Engineering @ **Fidelity International**
 
 ---
 
-### 日常 — outside the main plot.
+### <img src="assets/outside-plot.svg" alt="日常 — outside the main plot." />
 
 Football / Anime / Cooking / Creativity
 
-Probably overthinking football tactics or starting another
-side project before finishing the previous one.
+Probably overthinking football tactics or starting another side project before finishing the previous one.
 
 ---
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=2000&color=C4B5FD&center=true&vCenter=true&width=400&lines=未完成。;unfinished%2C+by+design." />
+  <img src="assets/footer.svg" alt="未完成。 — unfinished, by design." />
 
   `to be continued...`
 
