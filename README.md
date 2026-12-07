@@ -8,7 +8,7 @@
 
 </div>
 
-### <img src="assets/protagonist.svg" alt="主人公 — the protagonist." />
+<img src="assets/protagonist.png" height="28" alt="主人公 — the protagonist." />
 
 # just a guy on the internet.
 
@@ -16,7 +16,7 @@ Somewhere between building scalable systems and turning random midnight ideas in
 
 ---
 
-### <img src="assets/current-arc.svg" alt="現在 — the current arc." />
+<img src="assets/current-arc.png" height="28" alt="現在 — the current arc." />
 
 Engineering @ **Fidelity International**
 
@@ -35,7 +35,7 @@ Engineering @ **Fidelity International**
 
 ---
 
-### <img src="assets/outside-plot.svg" alt="日常 — outside the main plot." />
+<img src="assets/outside-plot.png" height="28" alt="日常 — outside the main plot." />
 
 Football / Anime / Cooking / Creativity
 
@@ -45,7 +45,9 @@ Probably overthinking football tactics or starting another side project before f
 
 <div align="center">
 
-  <img src="assets/footer.svg" alt="未完成。 — unfinished, by design." />
+  <img src="assets/footer.png" height="28" alt="未完成。" />
+
+  *unfinished, by design.*
 
   `to be continued...`
 
